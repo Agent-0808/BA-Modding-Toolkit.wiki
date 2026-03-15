@@ -1,13 +1,9 @@
-# BA Modding Toolkit
-
-## How to Use
-
 ### Settings
 
 - Click the **Settings** button at the top of the main interface to open the settings window, configure the game root directory and output directory.
 - Click the "Save" button to save the configuration, which will be automatically restored upon next startup.
 
-![How to update a mod with BAMT GUI](docs/help/gui-help-mod-update-en.png)
+![How to update a mod with BAMT GUI](https://github.com/Agent-0808/BA-Modding-Toolkit/blob/main/docs/help/gui-help-mod-update-en.png)
 
 ### Mod Update
 
