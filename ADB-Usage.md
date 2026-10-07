@@ -1,5 +1,7 @@
 # Connecting to Android Devices via ADB
 
+[简体中文](../ADB使用方法)
+
 > This guide explains how to connect to an Android phone directly via ADB and use the game resources on the device, so you no longer need to manually copy the Android folder from your phone to your PC.
 >
 > The **Mod Update** feature is used as an example below; the same steps apply to other features (such as Batch Update).
