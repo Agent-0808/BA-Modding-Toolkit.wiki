@@ -1,5 +1,7 @@
 # Usage
 
+[简体中文](使用方法)
+
 ## Settings
 
 - Click the **Settings** button at the top of the main interface to open the settings window, configure the game root directory and output directory.
